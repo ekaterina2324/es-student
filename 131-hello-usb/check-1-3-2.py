@@ -59,4 +59,5 @@ else:
     write_log(board, lines)
     print("Принято строк: %d, лог записан в %s" % (len(lines), LOG_NAME), end="\r\n")
 
+
     
